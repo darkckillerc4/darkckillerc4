@@ -58,7 +58,7 @@
   <img width="49%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=4ea1ff&fire=b48cff&currStreakLabel=4ea1ff&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e&stroke=30363d">
 </p>
 <p align="center">
-  <img width="98%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=darkckillerc4&bg_color=00000000&color=8b949e&line=4ea1ff&point=b48cff&area=true&area_color=4ea1ff&hide_border=true&title_color=4ea1ff">
+  <img width="98%" alt="Contribution activity graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg">
 </p>
 <p align="center">
   <picture>

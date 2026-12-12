@@ -1,4 +1,4 @@
-name: Draw the contribution snake
+name: Draw the contribution snake and activity graph
 
 on:
   schedule:
@@ -15,6 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+      - name: Draw the activity graph
+        run: python3 .github/scripts/activity.py dist/activity.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
