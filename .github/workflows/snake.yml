@@ -1,4 +1,4 @@
-name: Draw the snake, activity graph and language bar
+name: Draw the snake, stats, activity graph and language bar
 
 on:
   schedule:
@@ -23,6 +23,12 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
       - name: Count lines of code per language
         run: python3 .github/scripts/languages.py dist/languages.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOC_TOKEN: ${{ secrets.LOC_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+      - name: Draw the stats card
+        run: python3 .github/scripts/stats.py dist/stats.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOC_TOKEN: ${{ secrets.LOC_TOKEN }}

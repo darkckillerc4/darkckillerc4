@@ -2,7 +2,7 @@
 
 Public repos are counted every run. Private repos are counted too when the repo has a
 LOC_TOKEN secret (a read-only token); until then their numbers come from
-.github/languages-private.json, a snapshot.
+.github/private-snapshot.json, a snapshot.
 """
 import json, os, subprocess, sys, tempfile, urllib.request
 
@@ -52,7 +52,7 @@ def count(path):
 
 
 def tally():
-    totals, counted = {}, set()
+    totals = {}
     names, pat = repos()
     with tempfile.TemporaryDirectory() as tmp:
         for name, private in names:
@@ -64,15 +64,12 @@ def tally():
             if not ok:
                 print(f"skipped {name}")
                 continue
-            counted.add(name.lower())
             for k, v in count(dest).items():
                 totals[k] = totals.get(k, 0) + v
-    snap = os.path.join(os.path.dirname(__file__), "..", "languages-private.json")
-    if os.path.exists(snap):
-        for name, langs in json.load(open(snap)).items():
-            if name.lower() not in counted:
-                for k, v in langs.items():
-                    totals[k] = totals.get(k, 0) + v
+    snap = os.path.join(os.path.dirname(__file__), "..", "private-snapshot.json")
+    if not pat and os.path.exists(snap):  # no token yet: add the private repos' last known counts
+        for k, v in json.load(open(snap))["languages"].items():
+            totals[k] = totals.get(k, 0) + v
     return totals
 
 

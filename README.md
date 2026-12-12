@@ -64,8 +64,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=darkckillerc4&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=4ea1ff&icon_color=b48cff&text_color=8b949e&ring_color=4ea1ff">
-    <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=darkckillerc4&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=8250df&text_color=57606a&ring_color=0969da">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats.svg">
+    <img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats-light.svg">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=4ea1ff&fire=b48cff&currStreakLabel=4ea1ff&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e&stroke=30363d">
