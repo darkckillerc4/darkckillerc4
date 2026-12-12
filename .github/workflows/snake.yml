@@ -1,4 +1,4 @@
-name: Draw the contribution snake and activity graph
+name: Draw the snake, activity graph and language bar
 
 on:
   schedule:
@@ -13,13 +13,19 @@ permissions:
 jobs:
   snake:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Draw the activity graph
         run: python3 .github/scripts/activity.py dist/activity.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+      - name: Count lines of code per language
+        run: python3 .github/scripts/languages.py dist/languages.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOC_TOKEN: ${{ secrets.LOC_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
       - uses: Platane/snk@v3
         with:

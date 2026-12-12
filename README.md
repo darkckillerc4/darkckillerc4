@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/header.svg" alt="darkckillerc4: a terminal running a live packet capture demo and a Rust build, beside a radar sweep" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/header.svg">
+    <img src="assets/header-light.svg" alt="darkckillerc4: a terminal running a live packet capture demo and a Rust build, beside a radar sweep" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -18,7 +21,10 @@
 ### `$ ls ~/projects`
 
 <p align="center">
-  <a href="https://github.com/darkckillerc4/MiniWireshark"><img src="assets/card-miniwireshark.svg" alt="MiniWireshark: a network monitor that explains a network in plain English" width="100%"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/card-miniwireshark.svg">
+    <img src="assets/card-miniwireshark-light.svg" alt="MiniWireshark: a network monitor that explains a network in plain English" width="100%">
+  </picture></a>
 </p>
 
 <details>
@@ -33,7 +39,10 @@
 </details>
 
 <p align="center">
-  <img src="assets/card-framespool.svg" alt="FRAMESPOOL: a Rust capture, replay and editing engine for Windows 11, in the works" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/card-framespool.svg">
+    <img src="assets/card-framespool-light.svg" alt="FRAMESPOOL: a Rust capture, replay and editing engine for Windows 11, in the works" width="100%">
+  </picture>
 </p>
 
 ### `$ which --all tools`
@@ -54,11 +63,20 @@
 ### `$ git log --stat`
 
 <p align="center">
-  <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=darkckillerc4&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=4ea1ff&icon_color=b48cff&text_color=8b949e&ring_color=4ea1ff">
-  <img width="49%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=4ea1ff&fire=b48cff&currStreakLabel=4ea1ff&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e&stroke=30363d">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=darkckillerc4&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=4ea1ff&icon_color=b48cff&text_color=8b949e&ring_color=4ea1ff">
+    <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=darkckillerc4&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=8250df&text_color=57606a&ring_color=0969da">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=4ea1ff&fire=b48cff&currStreakLabel=4ea1ff&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e&stroke=30363d">
+    <img width="49%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=0969da&fire=8250df&currStreakLabel=0969da&sideLabels=57606a&dates=57606a&currStreakNum=57606a&sideNums=57606a&stroke=d0d7de">
+  </picture>
 </p>
 <p align="center">
-  <img width="98%" alt="Contribution activity graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg">
+    <img width="98%" alt="Contribution activity graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity-light.svg">
+  </picture>
 </p>
 <p align="center">
   <picture>
@@ -67,6 +85,18 @@
   </picture>
 </p>
 
+### `$ cloc ~/projects`
+
 <p align="center">
-  <img src="assets/footer.svg" alt="End of capture, 0 packets dropped" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages.svg">
+    <img width="98%" alt="Lines of code by language" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages-light.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/footer.svg">
+    <img src="assets/footer-light.svg" alt="End of capture, 0 packets dropped" width="100%">
+  </picture>
 </p>

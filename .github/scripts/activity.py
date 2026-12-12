@@ -1,4 +1,4 @@
-"""Draws the last 31 days of contributions as an SVG, using the workflow's own token."""
+"""Draws the last 31 days of contributions as dark and light SVGs, using the workflow's own token."""
 import json, os, sys, urllib.request
 from datetime import date
 
@@ -61,5 +61,12 @@ if __name__ == "__main__":
     else:
         days = fetch()
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
+    svg = draw(days)
     with open(OUT, "w") as f:
-        f.write(draw(days))
+        f.write(svg)
+    # light-mode twin: same drawing in GitHub's light palette
+    light = {"#4ea1ff": "#0969da", "#b48cff": "#8250df", "#8b949e": "#57606a"}
+    for k, v in light.items():
+        svg = svg.replace(k, v)
+    with open(OUT.replace(".svg", "-light.svg"), "w") as f:
+        f.write(svg)
