@@ -23,7 +23,7 @@ def fetch():
 def draw(days):
     W, H, L, R, T, B = 1000, 260, 56, 24, 56, 44
     pw, ph = W - L - R, H - T - B
-    top = max(4, max(c for _, c in days))
+    top = max(4, -(-max(c for _, c in days) // 4) * 4)
     step = pw / (len(days) - 1)
     pts = [(L + i * step, T + ph - c / top * ph) for i, (_, c) in enumerate(days)]
     line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
