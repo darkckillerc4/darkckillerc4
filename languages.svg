@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Lines of code by language: Python 127,413, Rust 43,697, HLSL 274</title>
+<style>.g{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:g .9s ease-out forwards}@keyframes g{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.g{animation:none;transform:none}}</style>
+<text x="40" y="42" font-size="20" font-weight="700" fill="#4ea1ff">Lines of code by language</text>
+<text x="960" y="42" font-size="14" fill="#8b949e" text-anchor="end">171,384 lines · counted daily</text>
+<clipPath id="c"><rect x="40" y="70" width="920" height="22" rx="11"/></clipPath>
+<rect x="40" y="70" width="920" height="22" rx="11" fill="#8b949e" fill-opacity=".15"/>
+<g clip-path="url(#c)"><rect class="g" style="animation-delay:0.00s" x="40.0" y="70" width="684.0" height="22" fill="#4ea1ff"/><rect class="g" style="animation-delay:0.25s" x="724.0" y="70" width="234.6" height="22" fill="#dea584"/><rect class="g" style="animation-delay:0.50s" x="958.5" y="70" width="10.0" height="22" fill="#b48cff"/></g>
+<circle cx="48.0" cy="136" r="7" fill="#4ea1ff"/><text x="64.0" y="142" font-size="17" font-weight="700" fill="#4ea1ff">Python</text><text x="64.0" y="166" font-size="14" fill="#8b949e">127,413 lines · 74.3%</text><circle cx="354.7" cy="136" r="7" fill="#dea584"/><text x="370.7" y="142" font-size="17" font-weight="700" fill="#dea584">Rust</text><text x="370.7" y="166" font-size="14" fill="#8b949e">43,697 lines · 25.5%</text><circle cx="661.3" cy="136" r="7" fill="#b48cff"/><text x="677.3" y="142" font-size="17" font-weight="700" fill="#b48cff">HLSL</text><text x="677.3" y="166" font-size="14" fill="#8b949e">274 lines · 0.2%</text>
+</svg>
