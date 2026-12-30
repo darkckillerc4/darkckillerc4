@@ -69,20 +69,18 @@ def streaks(counts):
 
 
 def draw(d, light):
-    tiles = [("Day streak", d["streak"], "#f97316", "#ef4444"), ("Longest streak", d["best"], "#ec4899", "#a855f7"),
-             ("Contributions, last year", d["year"], "#8b5cf6", "#3b82f6"), ("Commits in my repos", d["commits"], "#0ea5e9", "#06b6d4"),
-             ("Pull requests", d["prs"], "#10b981", "#84cc16"), ("Stars earned", d["stars"], "#eab308", "#f59e0b")]
-    defs, out = [], []
-    for i, (label, n, a, b) in enumerate(tiles):
-        x, y = (i % 3) * 336, (i // 3) * 112
-        defs.append(f'<linearGradient id="g{i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient>')
-        out.append(f'<g class="t" style="animation-delay:{i*.12:.2f}s"><rect x="{x}" y="{y}" width="328" height="104" rx="18" fill="url(#g{i})"/>'
-                   f'<text x="{x+164}" y="{y+58}" font-size="42" font-weight="800" fill="#fff" text-anchor="middle">{n:,}</text>'
-                   f'<text x="{x+164}" y="{y+86}" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">{label}</text></g>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
+    fg, mut, line, bg, accent = (("#1f2328", "#59636e", "#d1d9e0", "#ffffff", "#0969da") if light
+                                 else ("#e6edf3", "#8b949e", "#30363d", "#0d1117", "#58a6ff"))
+    tiles = [("day streak", d["streak"]), ("longest streak", d["best"]), ("contributions / year", d["year"]),
+             ("commits", d["commits"]), ("pull requests", d["prs"]), ("stars", d["stars"])]
+    out = "".join(
+        f'<text x="{83 + i*166}" y="52" font-size="28" font-weight="700" fill="{accent if i == 0 else fg}">{n:,}</text>'
+        f'<text x="{83 + i*166}" y="76" font-size="12" fill="{mut}">{label}</text>'
+        + (f'<path d="M{i*166} 22V82" stroke="{line}"/>' if i else "")
+        for i, (label, n) in enumerate(tiles))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="104" viewBox="0 0 1000 104" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" text-anchor="middle" role="img" aria-labelledby="t">
 <title id="t">{d["streak"]} day streak, longest {d["best"]}, {d["year"]:,} contributions in the last year, {d["commits"]:,} commits, {d["prs"]:,} pull requests, {d["stars"]:,} stars</title>
-<style></style>
-<defs>{"".join(defs)}</defs>{"".join(out)}
+<rect x=".5" y=".5" width="999" height="103" rx="10" fill="{bg}" stroke="{line}"/>{out}
 </svg>'''
 
 

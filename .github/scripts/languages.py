@@ -76,11 +76,11 @@ def tally():
 def draw(totals, light):
     top = sorted(totals.items(), key=lambda kv: -kv[1])[:5]
     tot = sum(totals.values()) or 1
-    title, mut = "#67e8f9", "#cbd5e1"
+    title, mut = ("#0969da", "#57606a") if light else ("#4ea1ff", "#8b949e")
     x, segs, leg = 40, [], []
     col_w = 920 / max(1, len(top))
     for i, (name, n) in enumerate(top):
-        c = LANGS[name][1]
+        c = LANGS[name][2 if light else 1]
         w = max(10, 920 * n / tot)
         segs.append(f'<rect class="g" style="animation-delay:{i*.25:.2f}s" x="{x:.1f}" y="70" width="{w:.1f}" height="22" fill="{c}"/>')
         x += w
@@ -90,9 +90,8 @@ def draw(totals, light):
                    f'<text x="{lx+24:.1f}" y="166" font-size="14" fill="{mut}">{n:,} lines · {100*n/tot:.1f}%</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Lines of code by language: {", ".join(f"{k} {v:,}" for k, v in top)}</title>
-<style>.g{{}}
+<style>.g{{transform-box:fill-box;transform-origin:left;}}
 </style>
-<rect width="1000" height="200" rx="18" fill="#0f172a"/>
 <text x="40" y="42" font-size="20" font-weight="700" fill="{title}">Lines of code by language</text>
 <text x="960" y="42" font-size="14" fill="{mut}" text-anchor="end">{tot:,} lines · counted daily</text>
 <clipPath id="c"><rect x="40" y="70" width="920" height="22" rx="11"/></clipPath>

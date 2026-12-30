@@ -36,17 +36,16 @@ def draw(days):
         f'<text x="{L+i*step:.1f}" y="{H-16}" text-anchor="middle">{d[5:].replace("-", "/")}</text>'
         for i, (d, _) in enumerate(days) if i % 5 == 0 or i == len(days) - 1)
     dots = "".join(
-        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{4 if c else 2.5}" fill="{"#facc15" if c else "#8b949e"}" fill-opacity="{1 if c else .5}"/>'
+        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{4 if c else 2.5}" fill="{"#b48cff" if c else "#8b949e"}" fill-opacity="{1 if c else .5}"/>'
         for (x, y), (_, c) in zip(pts, days))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
 <title id="t">Contributions over the last {len(days)} days: {total}</title>
-<style>.ln{{stroke-dasharray:4000;animation:d 2.2s ease-out backwards}}@keyframes d{{from{{stroke-dashoffset:4000}}}}
-@media (prefers-reduced-motion:reduce){{.ln{{animation:none;stroke-dashoffset:0}}}}</style>
-<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ec4899" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
-<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".35" stop-color="#a855f7"/><stop offset=".65" stop-color="#ec4899"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
-<rect width="{W}" height="{H}" rx="18" fill="#160f30"/>
-<g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#c4b5fd">
-<text x="{L}" y="28" font-size="17" font-weight="600" fill="#f9a8d4">Contribution activity</text>
+<style>.ln{{}}
+</style>
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ea1ff" stop-opacity=".35"/><stop offset="1" stop-color="#4ea1ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4ea1ff"/><stop offset="1" stop-color="#b48cff"/></linearGradient></defs>
+<g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#8b949e">
+<text x="{L}" y="28" font-size="17" font-weight="600" fill="#4ea1ff">Contribution activity</text>
 <text x="{L+pw}" y="28" font-size="13" text-anchor="end">last {len(days)} days · {total} contributions</text>
 {grid}{labels}</g>
 <path d="{area}" fill="url(#a)"/>

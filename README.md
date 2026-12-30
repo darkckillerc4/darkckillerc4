@@ -6,22 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img src="assets/color/b-release.svg" alt="Get MiniWireshark" width="200"></a>
-  <img src="assets/color/b-framespool.svg" alt="FRAMESPOOL: under development" width="270">
-  <br>
-  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/color/b-spotify.svg" alt="My Spotify" width="156"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img src="assets/color/b-bug.svg" alt="Found a bug?" width="156"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img src="assets/color/b-talk.svg" alt="Questions" width="147"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img src="assets/color/b-star.svg" alt="Star it" width="113"></a>
-</p>
-
-
-<p align="center">
-  <img src="assets/color/s-about.svg" alt="What I am into" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/color/interests.svg" alt="Into networks, graphics, privacy and craft" width="100%">
+  <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img src="assets/panels/b-mw.svg" alt="MiniWireshark" width="150"></a>
+  <img src="assets/panels/b-fs.svg" alt="FRAMESPOOL: under development" width="268">
+  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/panels/b-spotify.svg" alt="My Spotify" width="118"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img src="assets/panels/b-issues.svg" alt="Report a bug" width="126"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img src="assets/panels/b-talk.svg" alt="Discussions" width="118"></a>
 </p>
 
 ### `$ tail -f now.log`
@@ -32,9 +21,7 @@
 ! digging    packets, protocols, Windows graphics internals
 ```
 
-<p align="center">
-  <img src="assets/color/s-mw.svg" alt="MiniWireshark" width="100%">
-</p>
+### `$ cd miniwireshark`
 
 <p align="center">
   <a href="https://github.com/darkckillerc4/MiniWireshark"><picture>
@@ -69,16 +56,25 @@
 </table>
 
 <p align="center">
-  <img src="assets/color/s-fs.svg" alt="FRAMESPOOL" width="100%">
+  <img src="assets/panels/packet.svg" alt="A packet goes from the wire through capture, decoding and analysis to plain English" width="100%">
 </p>
-
-<p align="center">
-  <img src="assets/color/framespool.svg" alt="FRAMESPOOL, early alpha: screen, GPU, replay buffer, edit, export" width="100%">
-</p>
-
 
 <details>
-<summary><b>🎬 What FRAMESPOOL is meant to do</b></summary>
+<summary><b>Why write a decoder by hand?</b></summary>
+<br>
+
+Decoding every packet through a general library is too slow for a live window. MiniWireshark has its own fast path, keeps Scapy as the reference, and a self-test requires the two to agree. One benchmark run on 30 December 2026 decoded about 267,000 packets a second against 5,600 for the reference path. Run `python miniwireshark.py --bench` for your own numbers, or read [Under the hood](https://github.com/darkckillerc4/MiniWireshark/blob/main/docs/UNDER-THE-HOOD.md).
+
+</details>
+
+### `$ cd framespool`
+
+<p align="center">
+  <img src="assets/panels/frames.svg" alt="FRAMESPOOL, early alpha: screen, GPU, replay buffer, edit, export" width="100%">
+</p>
+
+<details>
+<summary><b>What FRAMESPOOL is meant to do</b></summary>
 <br>
 
 Early alpha: nothing is released yet, and any of this may change.
@@ -103,7 +99,7 @@ Early alpha: nothing is released yet, and any of this may change.
 | Source | [Public, MIT](https://github.com/darkckillerc4/MiniWireshark) | Private for now |
 
 <details>
-<summary><b>🧠 Problems I have been chewing on</b></summary>
+<summary><b>Problems I have been chewing on</b></summary>
 <br>
 
 - **Making a slow language keep up with a wire.** A hand-written packet decoder, checked against a reference decoder.
@@ -114,81 +110,43 @@ Early alpha: nothing is released yet, and any of this may change.
 
 </details>
 
-<p align="center">
-  <img src="assets/color/s-how.svg" alt="How it works" width="100%">
-</p>
+### `$ cat stack rules.toml`
 
 <p align="center">
-  <img src="assets/color/pipeline.svg" alt="How a packet becomes a sentence in MiniWireshark" width="100%">
+  <img src="assets/panels/stack.svg" alt="Stack by project" width="100%">
+</p>
+<p align="center">
+  <img src="assets/panels/rules.svg" alt="How I build: measure, test, keep it private, be honest" width="100%">
 </p>
 
-<details>
-<summary><b>⚡ Why write a decoder by hand?</b></summary>
-<br>
-
-Decoding every packet through a general library is too slow for a live window. MiniWireshark has its own fast path, keeps Scapy as the reference, and a self-test requires the two to agree. One benchmark run on 30 December 2026 decoded about 267,000 packets a second against 5,600 for the reference path. Run `python miniwireshark.py --bench` for your own numbers, or read [Under the hood](https://github.com/darkckillerc4/MiniWireshark/blob/main/docs/UNDER-THE-HOOD.md).
-
-</details>
+### `$ git log`
 
 <p align="center">
-  <img src="assets/color/s-build.svg" alt="How I build" width="100%">
+  <img src="assets/panels/history.svg" alt="MiniWireshark history from 4.0.0 to 6.0" width="100%">
 </p>
-
 <p align="center">
-  <img src="assets/color/rules.svg" alt="Measure it, test it, keep it private, say what is true" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats.svg">
+    <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats-light.svg" alt="Streak and contribution numbers" width="100%">
+  </picture>
 </p>
-
 <p align="center">
-  <img src="assets/color/timeline.svg" alt="MiniWireshark timeline, 4.0 to 6.0" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg">
+    <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity-light.svg" alt="Contribution activity graph" width="100%">
+  </picture>
 </p>
-
-<p align="center">
-  <img src="assets/color/s-tools.svg" alt="Toolbox" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/color/toolbox.svg" alt="Languages, network tools, interface, platforms and shipping" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/color/s-stats.svg" alt="Numbers" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats.svg" alt="Streak and contribution numbers" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg" alt="Contribution activity graph" width="100%">
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/snake-dark.svg">
-    <img alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/snake-light.svg" width="100%">
+    <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/snake-light.svg" alt="A snake eating the contribution graph" width="100%">
   </picture>
 </p>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages.svg" alt="Lines of code by language" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/color/s-contact.svg" alt="Say hi" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/color/spotify.svg" alt="My Spotify: click to listen along" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img src="assets/color/b-release.svg" alt="Get MiniWireshark" width="200"></a>
-  <img src="assets/color/b-framespool.svg" alt="FRAMESPOOL: under development" width="270">
-  <br>
-  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/color/b-spotify.svg" alt="My Spotify" width="156"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img src="assets/color/b-bug.svg" alt="Found a bug?" width="156"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img src="assets/color/b-talk.svg" alt="Questions" width="147"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img src="assets/color/b-star.svg" alt="Star it" width="113"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages.svg">
+    <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages-light.svg" alt="Lines of code by language" width="100%">
+  </picture>
 </p>
 
 <p align="center">
