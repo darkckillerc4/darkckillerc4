@@ -42,32 +42,47 @@ def gather():
             total += json.load(open(snap))["commits"]
     prs = get(f"/search/issues?q=author:{USER}+type:pr", TOKEN)["total_count"]
     stars = sum(r["stargazers_count"] for r in repos if not r["private"])
-    q = '{"query":"query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{totalContributions}}}}","variables":{"l":"%s"}}' % USER
+    q = '{"query":"query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}","variables":{"l":"%s"}}' % USER
     req = urllib.request.Request("https://api.github.com/graphql", data=q.encode(), headers={
         "Authorization": "bearer " + TOKEN, "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        year = json.load(r)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
-    return {"commits": total, "prs": prs, "stars": stars, "year": year}
+        cal = json.load(r)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    counts = [d["contributionCount"] for w in cal["weeks"] for d in w["contributionDays"]]
+    now, best = streaks(counts)
+    return {"commits": total, "prs": prs, "stars": stars, "year": cal["totalContributions"],
+            "streak": now, "best": best}
+
+
+def streaks(counts):
+    """(current, longest) run of days with a contribution. A quiet today does not end a run."""
+    best = run = 0
+    for n in counts:
+        run = run + 1 if n else 0
+        best = max(best, run)
+    tail = counts[:-1] if counts and not counts[-1] else counts
+    now = 0
+    for n in reversed(tail):
+        if not n:
+            break
+        now += 1
+    return now, best
 
 
 def draw(d, light):
-    title, mut, line, a, b = (("#0969da", "#57606a", "#d0d7de", "#0969da", "#8250df") if light
-                              else ("#4ea1ff", "#8b949e", "#30363d", "#4ea1ff", "#b48cff"))
-    tiles = [("Commits in my repos", d["commits"], a), ("Pull requests", d["prs"], b),
-             ("Stars earned", d["stars"], b), ("Contributions, last year", d["year"], a)]
-    out = []
-    for i, (label, n, c) in enumerate(tiles):
-        x, y = 24 + (i % 2) * 236, 64 + (i // 2) * 64
-        out.append(f'<g class="t" style="animation-delay:{i*.15:.2f}s">'
-                   f'<rect x="{x}" y="{y}" width="4" height="46" rx="2" fill="{c}"/>'
-                   f'<text x="{x+16}" y="{y+26}" font-size="26" font-weight="800" fill="{c}">{n:,}</text>'
-                   f'<text x="{x+16}" y="{y+44}" font-size="13" fill="{mut}">{label}</text></g>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
-<title id="t">{d["commits"]:,} commits in my repos, {d["prs"]:,} pull requests, {d["stars"]:,} stars, {d["year"]:,} contributions in the last year</title>
-<style>.t{{opacity:0;animation:f .5s ease-out forwards}}@keyframes f{{to{{opacity:1}}}}@media (prefers-reduced-motion:reduce){{.t{{animation:none;opacity:1}}}}</style>
-<text x="24" y="38" font-size="18" font-weight="700" fill="{title}">Stats</text>
-<line x1="24" x2="471" y1="50" y2="50" stroke="{line}"/>
-{"".join(out)}
+    tiles = [("Day streak", d["streak"], "#f97316", "#ef4444"), ("Longest streak", d["best"], "#ec4899", "#a855f7"),
+             ("Contributions, last year", d["year"], "#8b5cf6", "#3b82f6"), ("Commits in my repos", d["commits"], "#0ea5e9", "#06b6d4"),
+             ("Pull requests", d["prs"], "#10b981", "#84cc16"), ("Stars earned", d["stars"], "#eab308", "#f59e0b")]
+    defs, out = [], []
+    for i, (label, n, a, b) in enumerate(tiles):
+        x, y = (i % 3) * 336, (i // 3) * 112
+        defs.append(f'<linearGradient id="g{i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient>')
+        out.append(f'<g class="t" style="animation-delay:{i*.12:.2f}s"><rect x="{x}" y="{y}" width="328" height="104" rx="18" fill="url(#g{i})"/>'
+                   f'<text x="{x+164}" y="{y+58}" font-size="42" font-weight="800" fill="#fff" text-anchor="middle">{n:,}</text>'
+                   f'<text x="{x+164}" y="{y+86}" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">{label}</text></g>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">{d["streak"]} day streak, longest {d["best"]}, {d["year"]:,} contributions in the last year, {d["commits"]:,} commits, {d["prs"]:,} pull requests, {d["stars"]:,} stars</title>
+<style></style>
+<defs>{"".join(defs)}</defs>{"".join(out)}
 </svg>'''
 
 

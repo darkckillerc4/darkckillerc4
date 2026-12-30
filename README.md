@@ -6,11 +6,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img alt="MiniWireshark latest release" src="https://img.shields.io/github/v/release/darkckillerc4/MiniWireshark?style=for-the-badge&label=MiniWireshark&color=4ea1ff&labelColor=14243b"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img src="assets/color/b-release.svg" alt="Get MiniWireshark" width="200"></a>
+  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/color/b-spotify.svg" alt="My Spotify" width="156"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img src="assets/color/b-bug.svg" alt="Found a bug?" width="156"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img src="assets/color/b-talk.svg" alt="Questions" width="147"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img src="assets/color/b-star.svg" alt="Star it" width="113"></a>
+</p>
+
+
+<p align="center">
+  <img src="assets/color/s-about.svg" alt="What I am into" width="100%">
 </p>
 
 <p align="center">
-  <a href="#-ls-projects">Projects</a> · <a href="#-man-packet">How it works</a> · <a href="#-cat-rules">How I build</a> · <a href="#-git-log---stat">Stats</a> · <a href="#-contact">Say hi</a>
+  <img src="assets/color/interests.svg" alt="Into networks, graphics, privacy and craft" width="100%">
 </p>
 
 ### `$ tail -f now.log`
@@ -21,7 +30,9 @@
 ! digging    packets, protocols, Windows graphics internals
 ```
 
-### `$ ls ~/projects`
+<p align="center">
+  <img src="assets/color/s-mw.svg" alt="MiniWireshark" width="100%">
+</p>
 
 <p align="center">
   <a href="https://github.com/darkckillerc4/MiniWireshark"><picture>
@@ -56,11 +67,13 @@
 </table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/framespool-flow.svg">
-    <img src="assets/framespool-flow-light.svg" alt="FRAMESPOOL, early alpha: screen capture, GPU processing, replay buffer, editing and export to a target size" width="100%">
-  </picture>
+  <img src="assets/color/s-fs.svg" alt="FRAMESPOOL" width="100%">
 </p>
+
+<p align="center">
+  <img src="assets/color/framespool.svg" alt="FRAMESPOOL, early alpha: screen, GPU, replay buffer, edit, export" width="100%">
+</p>
+
 
 <details>
 <summary><b>🎬 What FRAMESPOOL is meant to do</b></summary>
@@ -99,13 +112,12 @@ Early alpha: nothing is released yet, and any of this may change.
 
 </details>
 
-### `$ man packet`
+<p align="center">
+  <img src="assets/color/s-how.svg" alt="How it works" width="100%">
+</p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/pipeline.svg">
-    <img src="assets/pipeline-light.svg" alt="A packet goes from the wire through capture, a custom decoder and analysis to a plain English explanation" width="100%">
-  </picture>
+  <img src="assets/color/pipeline.svg" alt="How a packet becomes a sentence in MiniWireshark" width="100%">
 </p>
 
 <details>
@@ -116,79 +128,63 @@ Decoding every packet through a general library is too slow for a live window. M
 
 </details>
 
-### `$ cat rules`
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/principles.svg">
-    <img src="assets/principles-light.svg" alt="How I build: measure it, test it, keep it private, say only what you can show" width="100%">
-  </picture>
+  <img src="assets/color/s-build.svg" alt="How I build" width="100%">
 </p>
 
-### `$ git tag --sort=date`
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/timeline.svg">
-    <img src="assets/timeline-light.svg" alt="MiniWireshark timeline from 4.0 in October 2026 to 6.0 next" width="100%">
-  </picture>
+  <img src="assets/color/rules.svg" alt="Measure it, test it, keep it private, say what is true" width="100%">
 </p>
 
-### `$ which --all tools`
-
 <p align="center">
-  <img alt="Python, Rust, Windows, Linux, macOS, Git, GitHub, SQLite" src="https://skillicons.dev/icons?i=python,rust,windows,linux,apple,git,github,sqlite&perline=8">
-</p>
-<p align="center">
-  <img alt="Scapy" src="https://img.shields.io/badge/Scapy-1f3a5f?style=flat-square">
-  <img alt="Npcap" src="https://img.shields.io/badge/Npcap-1f3a5f?style=flat-square">
-  <img alt="Tkinter" src="https://img.shields.io/badge/Tkinter-1f3a5f?style=flat-square">
-  <img alt="egui" src="https://img.shields.io/badge/egui-5a3a24?style=flat-square">
-  <img alt="Direct3D 11" src="https://img.shields.io/badge/Direct3D_11-5a3a24?style=flat-square">
-  <img alt="HLSL" src="https://img.shields.io/badge/HLSL-5a3a24?style=flat-square">
+  <img src="assets/color/timeline.svg" alt="MiniWireshark timeline, 4.0 to 6.0" width="100%">
 </p>
 
-### `$ git log --stat`
+<p align="center">
+  <img src="assets/color/s-tools.svg" alt="Toolbox" width="100%">
+</p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats.svg">
-    <img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats-light.svg">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=4ea1ff&fire=b48cff&currStreakLabel=4ea1ff&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e&stroke=30363d">
-    <img width="49%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=darkckillerc4&hide_border=true&background=00000000&ring=0969da&fire=8250df&currStreakLabel=0969da&sideLabels=57606a&dates=57606a&currStreakNum=57606a&sideNums=57606a&stroke=d0d7de">
-  </picture>
+  <img src="assets/color/toolbox.svg" alt="Languages, network tools, interface, platforms and shipping" width="100%">
 </p>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg">
-    <img width="98%" alt="Contribution activity graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity-light.svg">
-  </picture>
+  <img src="assets/color/s-stats.svg" alt="Numbers" width="100%">
 </p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/stats.svg" alt="Streak and contribution numbers" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/activity.svg" alt="Contribution activity graph" width="100%">
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/snake-dark.svg">
-    <img alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/snake-light.svg">
+    <img alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/snake-light.svg" width="100%">
   </picture>
 </p>
 
-### `$ cloc ~/projects`
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages.svg">
-    <img width="98%" alt="Lines of code by language" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages-light.svg">
-  </picture>
+  <img src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages.svg" alt="Lines of code by language" width="100%">
 </p>
 
-### `$ contact`
+<p align="center">
+  <img src="assets/color/s-contact.svg" alt="Say hi" width="100%">
+</p>
 
 <p align="center">
-  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img alt="Report a bug" src="https://img.shields.io/badge/found_a_bug%3F-tell_me-4ea1ff?style=for-the-badge&labelColor=14243b"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img alt="Discussions" src="https://img.shields.io/badge/questions%3F-discussions-b48cff?style=for-the-badge&labelColor=14243b"></a>
-  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img alt="My Spotify" src="https://img.shields.io/badge/My_Spotify-1db954?style=for-the-badge&logo=spotify&logoColor=white"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/darkckillerc4/MiniWireshark?style=for-the-badge&label=stars&color=e3b341&labelColor=14243b"></a>
+  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/color/spotify.svg" alt="My Spotify: click to listen along" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img src="assets/color/b-release.svg" alt="Get MiniWireshark" width="200"></a>
+  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img src="assets/color/b-spotify.svg" alt="My Spotify" width="156"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img src="assets/color/b-bug.svg" alt="Found a bug?" width="156"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img src="assets/color/b-talk.svg" alt="Questions" width="147"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img src="assets/color/b-star.svg" alt="Star it" width="113"></a>
 </p>
 
 <p align="center">
