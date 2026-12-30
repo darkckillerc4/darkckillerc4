@@ -187,6 +187,7 @@ Decoding every packet through a general library is too slow for a live window. M
 <p align="center">
   <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img alt="Report a bug" src="https://img.shields.io/badge/found_a_bug%3F-tell_me-4ea1ff?style=for-the-badge&labelColor=14243b"></a>
   <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img alt="Discussions" src="https://img.shields.io/badge/questions%3F-discussions-b48cff?style=for-the-badge&labelColor=14243b"></a>
+  <a href="https://open.spotify.com/user/m9pl4vzn3onh4u3jkz5gwmj33"><img alt="My Spotify" src="https://img.shields.io/badge/My_Spotify-1db954?style=for-the-badge&logo=spotify&logoColor=white"></a>
   <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/darkckillerc4/MiniWireshark?style=for-the-badge&label=stars&color=e3b341&labelColor=14243b"></a>
 </p>
 
