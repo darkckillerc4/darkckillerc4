@@ -7,14 +7,6 @@
 
 <p align="center">
   <a href="https://github.com/darkckillerc4/MiniWireshark/releases/latest"><img alt="MiniWireshark latest release" src="https://img.shields.io/github/v/release/darkckillerc4/MiniWireshark?style=for-the-badge&label=MiniWireshark&color=4ea1ff&labelColor=14243b"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=darkckillerc4&style=for-the-badge&color=b48cff&label=views">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/whoami.svg">
-    <img src="assets/whoami-light.svg" alt="A terminal introducing darkckillerc4: networks, packets, capture engines and Windows graphics. Measure it, test it, say only what you can show" width="100%">
-  </picture>
 </p>
 
 <p align="center">
@@ -24,7 +16,7 @@
 ### `$ tail -f now.log`
 
 ```diff
-+ shipping   MiniWireshark 6.0 · the new Modern UX is merged
++ building   MiniWireshark 6.0 · a new Modern look
 + building   FRAMESPOOL · a capture tool in Rust, early alpha
 ! digging    packets, protocols, Windows graphics internals
 ```
@@ -70,13 +62,11 @@
   </picture>
 </p>
 
-<p align="center"><sub>Early alpha. The source is private and there are no screenshots until it is further along.</sub></p>
-
 <details>
 <summary><b>🎬 What FRAMESPOOL is meant to do</b></summary>
 <br>
 
-It is very early. Things are unfinished, broken or likely to change, and nothing is released.
+Early alpha: nothing is released yet, and any of this may change.
 
 | Goal | What that means |
 |---|---|
@@ -131,7 +121,7 @@ Decoding every packet through a general library is too slow for a live window. M
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/principles.svg">
-    <img src="assets/principles-light.svg" alt="How I build: measured, tested, private, honest" width="100%">
+    <img src="assets/principles-light.svg" alt="How I build: measure it, test it, keep it private, say only what you can show" width="100%">
   </picture>
 </p>
 
@@ -156,7 +146,6 @@ Decoding every packet through a general library is too slow for a live window. M
   <img alt="egui" src="https://img.shields.io/badge/egui-5a3a24?style=flat-square">
   <img alt="Direct3D 11" src="https://img.shields.io/badge/Direct3D_11-5a3a24?style=flat-square">
   <img alt="HLSL" src="https://img.shields.io/badge/HLSL-5a3a24?style=flat-square">
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-1f3a5f?style=flat-square&logo=sqlite&logoColor=white">
 </p>
 
 ### `$ git log --stat`
@@ -198,7 +187,7 @@ Decoding every packet through a general library is too slow for a live window. M
 <p align="center">
   <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img alt="Report a bug" src="https://img.shields.io/badge/found_a_bug%3F-tell_me-4ea1ff?style=for-the-badge&labelColor=14243b"></a>
   <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img alt="Discussions" src="https://img.shields.io/badge/questions%3F-discussions-b48cff?style=for-the-badge&labelColor=14243b"></a>
-  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/darkckillerc4/MiniWireshark?style=for-the-badge&label=star_it&color=e3b341&labelColor=14243b"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/darkckillerc4/MiniWireshark?style=for-the-badge&label=stars&color=e3b341&labelColor=14243b"></a>
 </p>
 
 <p align="center">
