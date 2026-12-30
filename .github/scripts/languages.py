@@ -90,8 +90,8 @@ def draw(totals, light):
                    f'<text x="{lx+24:.1f}" y="166" font-size="14" fill="{mut}">{n:,} lines · {100*n/tot:.1f}%</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Lines of code by language: {", ".join(f"{k} {v:,}" for k, v in top)}</title>
-<style>.g{{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:g .9s ease-out forwards}}@keyframes g{{to{{transform:scaleX(1)}}}}
-@media (prefers-reduced-motion:reduce){{.g{{animation:none;transform:none}}}}</style>
+<style>.g{{transform-box:fill-box;transform-origin:left;}}
+</style>
 <text x="40" y="42" font-size="20" font-weight="700" fill="{title}">Lines of code by language</text>
 <text x="960" y="42" font-size="14" fill="{mut}" text-anchor="end">{tot:,} lines · counted daily</text>
 <clipPath id="c"><rect x="40" y="70" width="920" height="22" rx="11"/></clipPath>

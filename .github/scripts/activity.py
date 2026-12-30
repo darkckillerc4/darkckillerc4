@@ -40,8 +40,8 @@ def draw(days):
         for (x, y), (_, c) in zip(pts, days))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
 <title id="t">Contributions over the last {len(days)} days: {total}</title>
-<style>.ln{{stroke-dasharray:4000;stroke-dashoffset:4000;animation:d 2.2s ease-out forwards}}@keyframes d{{to{{stroke-dashoffset:0}}}}
-@media (prefers-reduced-motion:reduce){{.ln{{animation:none;stroke-dashoffset:0}}}}</style>
+<style>.ln{{}}
+</style>
 <defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ea1ff" stop-opacity=".35"/><stop offset="1" stop-color="#4ea1ff" stop-opacity="0"/></linearGradient>
 <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4ea1ff"/><stop offset="1" stop-color="#b48cff"/></linearGradient></defs>
 <g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#8b949e">
