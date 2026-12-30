@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/header.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg">
     <img src="assets/header-light.svg" alt="darkckillerc4: a terminal running a live packet capture demo and a Rust build, beside a radar sweep" width="100%">
   </picture>
 </p>
@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/darkckillerc4/MiniWireshark"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/card-miniwireshark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-miniwireshark.svg">
     <img src="assets/card-miniwireshark-light.svg" alt="MiniWireshark: a network monitor that explains a network in plain English" width="100%">
   </picture></a>
 </p>
@@ -56,76 +56,63 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/card-framespool.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-framespool.svg">
     <img src="assets/card-framespool-light.svg" alt="FRAMESPOOL: a Rust capture, replay and editing tool for Windows 11, early alpha" width="100%">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/framespool-flow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/framespool-flow.svg">
     <img src="assets/framespool-flow-light.svg" alt="FRAMESPOOL, early alpha: screen capture, GPU processing, replay buffer, editing and export to a target size" width="100%">
   </picture>
 </p>
 
-<details>
-<summary><b>🎬 What FRAMESPOOL is meant to do</b></summary>
-<br>
-
-Early alpha: nothing is released yet, and any of this may change.
-
-| Goal | What that means |
-|---|---|
-| Screenshots | Pick a region or window, mark it up, blank out secrets, copy |
-| Recording and replay | Record the screen with app and mic audio, or save the last few seconds after they happen |
-| Shrink to fit | Name a file size and have the clip encoded to fit under it |
-| Stay local | No cloud and no account |
-
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/goals.svg">
+    <img src="assets/goals-light.svg" alt="What FRAMESPOOL is meant to do: screenshots with markup and blanked-out secrets, recording and instant replay, clips shrunk to a chosen file size, no cloud and no account" width="100%">
+  </picture>
+</p>
 
 ### `$ diff miniwireshark framespool`
 
-| | MiniWireshark | FRAMESPOOL |
-|---|---|---|
-| Does | Explains what your network is doing | Captures and shrinks what your screen is doing |
-| Written in | Python | Rust and HLSL |
-| Runs on | Windows, Linux, macOS | Windows 11 |
-| Stage | Released, 6.0 in progress | Early alpha |
-| Source | [Public, MIT](https://github.com/darkckillerc4/MiniWireshark) | Private for now |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/compare.svg">
+    <img src="assets/compare-light.svg" alt="Side by side. MiniWireshark explains what your network is doing: Python, runs on Windows, Linux and macOS, released with 6.0 in progress, public under MIT. FRAMESPOOL captures and shrinks what your screen does: Rust and HLSL, Windows 11, early alpha, private for now" width="100%">
+  </picture>
+</p>
 
-<details>
-<summary><b>🧠 Problems I have been chewing on</b></summary>
-<br>
+### `$ grep -r HARD ~/projects`
 
-- **Making a slow language keep up with a wire.** A hand-written packet decoder, checked against a reference decoder.
-- **Saying only what is true.** A monitor on a switched network can't see everything, so it has to say what it can't see.
-- **Updating safely.** Signed releases, verified before anything is replaced.
-- **Getting frames off the GPU** without stalling the thing being recorded.
-- **Hitting a file size** without quietly wrecking the video to get there.
-
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/problems.svg">
+    <img src="assets/problems-light.svg" alt="Problems I have been chewing on: making a slow language keep up with a wire, saying only what is true, updating safely, getting frames off the GPU without stalling the app, and hitting a file size without wrecking the video" width="100%">
+  </picture>
+</p>
 
 ### `$ man packet`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/pipeline.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline.svg">
     <img src="assets/pipeline-light.svg" alt="A packet goes from the wire through capture, a custom decoder and analysis to a plain English explanation" width="100%">
   </picture>
 </p>
 
-<details>
-<summary><b>⚡ Why write a decoder by hand?</b></summary>
-<br>
-
-Decoding every packet through a general library is too slow for a live window. MiniWireshark has its own fast path, keeps Scapy as the reference, and a self-test requires the two to agree. One benchmark run on 30 December 2026 decoded about 267,000 packets a second against 5,600 for the reference path. Run `python miniwireshark.py --bench` for your own numbers, or read [Under the hood](https://github.com/darkckillerc4/MiniWireshark/blob/main/docs/UNDER-THE-HOOD.md).
-
-</details>
+<p align="center">
+  <a href="https://github.com/darkckillerc4/MiniWireshark/blob/main/docs/UNDER-THE-HOOD.md"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/decoder.svg">
+    <img src="assets/decoder-light.svg" alt="Why write a decoder by hand: one benchmark run on 30 December 2026 decoded about 267,000 packets a second on the custom path against 5,600 with Scapy, about 47 times faster. A self-test requires the two to agree" width="100%">
+  </picture></a>
+</p>
 
 ### `$ cat rules`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/principles.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/principles.svg">
     <img src="assets/principles-light.svg" alt="How I build: measure it, test it, keep it private, say only what you can show" width="100%">
   </picture>
 </p>
@@ -134,7 +121,7 @@ Decoding every packet through a general library is too slow for a live window. M
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/timeline.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/timeline.svg">
     <img src="assets/timeline-light.svg" alt="MiniWireshark timeline from 4.0 in October 2026 to 6.0 next" width="100%">
   </picture>
 </p>
@@ -192,7 +179,7 @@ Decoding every packet through a general library is too slow for a live window. M
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/whoami.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/whoami.svg">
     <img src="assets/whoami-light.svg" alt="A terminal introducing darkckillerc4: networks, packets, capture engines and Windows graphics" width="100%">
   </picture>
 </p>
@@ -207,7 +194,7 @@ Decoding every packet through a general library is too slow for a live window. M
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/footer.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
     <img src="assets/footer-light.svg" alt="End of capture, 0 packets dropped" width="100%">
   </picture>
 </p>
