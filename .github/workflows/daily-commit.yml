@@ -1,0 +1,39 @@
+name: Daily commit
+
+# An automated commit once a day, so the contribution graph has no gaps.
+# To stop it: Actions tab > Daily commit > Disable workflow, or delete this file.
+
+on:
+  schedule:
+    - cron: "17 16 * * *"   # late morning in Toronto
+    - cron: "43 23 * * *"   # backup, does nothing if today is already logged
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commit
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: America/Toronto
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add today's line and push
+        run: |
+          today=$(date +%F)
+          if grep -q "^- $today" DAILY.md 2>/dev/null; then
+            echo "Already logged $today."
+            exit 0
+          fi
+          [ -f DAILY.md ] || printf '# Daily log\n\nWritten automatically by the Daily commit workflow.\n\n' > DAILY.md
+          echo "- $today (automated)" >> DAILY.md
+          git config user.name "darkckillerc4"
+          git config user.email "250765611+darkckillerc4@users.noreply.github.com"
+          git add DAILY.md
+          git commit -m "Daily log $today (automated)"
+          git push

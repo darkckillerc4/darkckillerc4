@@ -10,6 +10,17 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=darkckillerc4&style=for-the-badge&color=b48cff&label=views">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/whoami.svg">
+    <img src="assets/whoami-light.svg" alt="A terminal introducing darkckillerc4: networks, packets, capture engines and Windows graphics. Measure it, test it, say only what you can show" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="#-ls-projects">Projects</a> · <a href="#-man-packet">How it works</a> · <a href="#-cat-rules">How I build</a> · <a href="#-git-log---stat">Stats</a> · <a href="#-contact">Say hi</a>
+</p>
+
 ### `$ tail -f now.log`
 
 ```diff
@@ -42,6 +53,41 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/card-framespool.svg">
     <img src="assets/card-framespool-light.svg" alt="FRAMESPOOL: a Rust capture, replay and editing engine for Windows 11, in the works" width="100%">
+  </picture>
+</p>
+
+### `$ man packet`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/pipeline.svg">
+    <img src="assets/pipeline-light.svg" alt="A packet goes from the wire through capture, a custom decoder and analysis to a plain English explanation" width="100%">
+  </picture>
+</p>
+
+<details>
+<summary><b>⚡ Why write a decoder by hand?</b></summary>
+<br>
+
+Decoding every packet through a general library is too slow for a live window. MiniWireshark has its own fast path, keeps Scapy as the reference, and a self-test requires the two to agree. One benchmark run on 30 December 2026 decoded about 267,000 packets a second against 5,600 for the reference path. Run `python miniwireshark.py --bench` for your own numbers, or read [Under the hood](https://github.com/darkckillerc4/MiniWireshark/blob/main/docs/UNDER-THE-HOOD.md).
+
+</details>
+
+### `$ cat rules`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/principles.svg">
+    <img src="assets/principles-light.svg" alt="How I build: measured, tested, private, honest" width="100%">
+  </picture>
+</p>
+
+### `$ git tag --sort=date`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/timeline.svg">
+    <img src="assets/timeline-light.svg" alt="MiniWireshark timeline from 4.0 in October 2026 to 6.0 next" width="100%">
   </picture>
 </p>
 
@@ -92,6 +138,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages.svg">
     <img width="98%" alt="Lines of code by language" src="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/output/languages-light.svg">
   </picture>
+</p>
+
+### `$ contact`
+
+<p align="center">
+  <a href="https://github.com/darkckillerc4/MiniWireshark/issues/new/choose"><img alt="Report a bug" src="https://img.shields.io/badge/found_a_bug%3F-tell_me-4ea1ff?style=for-the-badge&labelColor=14243b"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/discussions"><img alt="Discussions" src="https://img.shields.io/badge/questions%3F-discussions-b48cff?style=for-the-badge&labelColor=14243b"></a>
+  <a href="https://github.com/darkckillerc4/MiniWireshark/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/darkckillerc4/MiniWireshark?style=for-the-badge&label=star_it&color=e3b341&labelColor=14243b"></a>
 </p>
 
 <p align="center">
