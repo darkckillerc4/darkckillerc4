@@ -25,7 +25,7 @@
 
 ```diff
 + shipping   MiniWireshark 6.0 · the new Modern UX is merged
-+ building   FRAMESPOOL · a lossless capture engine in Rust
++ building   FRAMESPOOL · a capture tool in Rust, early alpha
 ! digging    packets, protocols, Windows graphics internals
 ```
 
@@ -38,23 +38,76 @@
   </picture></a>
 </p>
 
-<details>
-<summary><b>👀 Peek at the MiniWireshark dashboard</b> (demo data)</summary>
-<br>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/dark-dash.png">
-    <img src="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/light-dash.png" alt="MiniWireshark dashboard showing simulated demo data" width="92%">
-  </picture>
-</p>
-</details>
+#### Inside MiniWireshark <sub>(demo data)</sub>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/dark-dash.png"><img src="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/light-dash.png" alt="MiniWireshark dashboard with demo data" width="100%"></picture>
+<br><sub><b>Dashboard</b>: is anything wrong?</sub>
+</td>
+<td width="50%" align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/dark-devices.png"><img src="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/light-devices.png" alt="MiniWireshark devices view with demo data" width="100%"></picture>
+<br><sub><b>Devices</b>: who is on the network</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/dark-map.png"><img src="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/light-map.png" alt="MiniWireshark network map with demo data" width="100%"></picture>
+<br><sub><b>Map</b>: how it fits together</sub>
+</td>
+<td width="50%" align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/dark-packets.png"><img src="https://raw.githubusercontent.com/darkckillerc4/MiniWireshark/main/docs/assets/screens/light-packets.png" alt="MiniWireshark packet view with demo data" width="100%"></picture>
+<br><sub><b>Packets</b>: the detail when you want it</sub>
+</td>
+</tr>
+</table>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/card-framespool.svg">
-    <img src="assets/card-framespool-light.svg" alt="FRAMESPOOL: a Rust capture, replay and editing engine for Windows 11, in the works" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkckillerc4/darkckillerc4/main/assets/framespool-flow.svg">
+    <img src="assets/framespool-flow-light.svg" alt="FRAMESPOOL, early alpha: screen capture, GPU processing, replay buffer, editing and export to a target size" width="100%">
   </picture>
 </p>
+
+<p align="center"><sub>Early alpha. The source is private and there are no screenshots until it is further along.</sub></p>
+
+<details>
+<summary><b>🎬 What FRAMESPOOL is meant to do</b></summary>
+<br>
+
+It is very early. Things are unfinished, broken or likely to change, and nothing is released.
+
+| Goal | What that means |
+|---|---|
+| Screenshots | Pick a region or window, mark it up, blank out secrets, copy |
+| Recording and replay | Record the screen with app and mic audio, or save the last few seconds after they happen |
+| Shrink to fit | Name a file size and have the clip encoded to fit under it |
+| Stay local | No cloud and no account |
+
+</details>
+
+### `$ diff miniwireshark framespool`
+
+| | MiniWireshark | FRAMESPOOL |
+|---|---|---|
+| Does | Explains what your network is doing | Captures and shrinks what your screen is doing |
+| Written in | Python | Rust and HLSL |
+| Runs on | Windows, Linux, macOS | Windows 11 |
+| Stage | Released, 6.0 in progress | Early alpha |
+| Source | [Public, MIT](https://github.com/darkckillerc4/MiniWireshark) | Private for now |
+
+<details>
+<summary><b>🧠 Problems I have been chewing on</b></summary>
+<br>
+
+- **Making a slow language keep up with a wire.** A hand-written packet decoder, checked against a reference decoder.
+- **Saying only what is true.** A monitor on a switched network can't see everything, so it has to say what it can't see.
+- **Updating safely.** Signed releases, verified before anything is replaced.
+- **Getting frames off the GPU** without stalling the thing being recorded.
+- **Hitting a file size** without quietly wrecking the video to get there.
+
+</details>
 
 ### `$ man packet`
 
