@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" text-anchor="middle" role="img" aria-labelledby="t">
+<title id="t">Current streak 7 days, longest streak 7 days, 119 contributions in the last year</title>
+<style>.r{transform-box:fill-box;transform-origin:center;animation:r 9s linear infinite}@keyframes r{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.r{animation:none}}</style>
+<text x="24" y="38" font-size="18" font-weight="700" fill="#4ea1ff" text-anchor="start">Streak</text>
+<line x1="24" x2="471" y1="50" y2="50" stroke="#30363d"/>
+<path d="M166 72V176M329 72V176" stroke="#30363d"/>
+<text x="90" y="116" font-size="26" font-weight="800" fill="#b48cff">119</text>
+<text x="90" y="140" font-size="13" fill="#8b949e">Contributions</text><text x="90" y="157" font-size="12" fill="#8b949e">last year</text>
+<circle cx="247.5" cy="110" r="38" fill="none" stroke="#30363d" stroke-width="5"/>
+<circle class="r" cx="247.5" cy="110" r="38" fill="none" stroke="#4ea1ff" stroke-width="5" stroke-linecap="round" stroke-dasharray="170 69"/>
+<text x="247.5" y="120" font-size="28" font-weight="800" fill="#f0883e">7</text>
+<text x="247.5" y="174" font-size="13" font-weight="700" fill="#4ea1ff">Current streak</text>
+<text x="405" y="116" font-size="26" font-weight="800" fill="#b48cff">7</text>
+<text x="405" y="140" font-size="13" fill="#8b949e">Longest streak</text><text x="405" y="157" font-size="12" fill="#8b949e">days</text>
+</svg>

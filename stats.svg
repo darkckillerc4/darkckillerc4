@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">409 commits in my repos, 16 pull requests, 5 stars, 119 contributions in the last year</title>
+<text x="24" y="38" font-size="18" font-weight="700" fill="#4ea1ff">Stats</text>
+<line x1="24" x2="471" y1="50" y2="50" stroke="#30363d"/>
+<g><rect x="24" y="64" width="4" height="46" rx="2" fill="#4ea1ff"/><text x="40" y="90" font-size="26" font-weight="800" fill="#4ea1ff">409</text><text x="40" y="108" font-size="13" fill="#8b949e">Commits in my repos</text></g><g><rect x="260" y="64" width="4" height="46" rx="2" fill="#b48cff"/><text x="276" y="90" font-size="26" font-weight="800" fill="#b48cff">16</text><text x="276" y="108" font-size="13" fill="#8b949e">Pull requests</text></g><g><rect x="24" y="128" width="4" height="46" rx="2" fill="#b48cff"/><text x="40" y="154" font-size="26" font-weight="800" fill="#b48cff">5</text><text x="40" y="172" font-size="13" fill="#8b949e">Stars earned</text></g><g><rect x="260" y="128" width="4" height="46" rx="2" fill="#4ea1ff"/><text x="276" y="154" font-size="26" font-weight="800" fill="#4ea1ff">119</text><text x="276" y="172" font-size="13" fill="#8b949e">Contributions, last year</text></g>
+</svg>
